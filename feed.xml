@@ -36,14 +36,9 @@
 <p dir="ltr">It takes a few layers of software running together behind the scenes to remap your Move controller to your Windows mouse cursor, so it’s a little janky to set up at first. Once it’s locked in, though, it plays great and you completely forget how many apps are running in the background.</p>
 </div>
 <div>
-<blockquote dir="ltr">
 <div>
-<p dir="ltr"><strong>Quick Note on Multiplayer:</strong> This setup maps your Move controller to the Windows mouse cursor. Because Windows doesn't easily support multiple independent mice out of the box, <strong>this guide is for single-player only.</strong> (I'll touch more on multiplayer at the end!)</p>
+<p dir="ltr"><em><strong>Quick Note on Multiplayer:</strong> This setup maps your Move controller to the Windows mouse cursor. Because Windows doesn't easily support multiple independent mice out of the box, <strong>this guide is for single-player only.</strong> (I'll touch more on multiplayer at the end!)</em></p>
 </div>
-</blockquote>
-</div>
-<div>
-<h2 dir="ltr">Hardware &amp; Software You’ll Need</h2>
 </div>
 <div>
 <h3 dir="ltr">Hardware Requirements</h3>
@@ -324,6 +319,8 @@
 </div>
 <div>
 <p dir="ltr">If you happen to own a PCVR headset (like a Quest via Link), <strong><a href="https://www.emuvr.net/wiki/Main_Page">EmuVR</a></strong> lets you stand in a virtual retro bedroom and aim directly at a virtual CRT TV using your VR motion controllers. It supports PS1 light gun games like <i>Time Crisis 1</i> right out of the box with zero tracking utilities required.</p>
+<hr>
+<p dir="ltr">PSMoveServiceEX <a href="https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager">https://github.com/Timocop/PSMoveServiceEx-Virtual-Device-Manager</a> <br>PSMoveService (optional OG) <a href="https://github.com/psmoveservice/PSMoveService">https://github.com/psmoveservice/PSMoveService</a> <br>FreepieBridge <a href="https://github.com/HipsterSloth/PSMoveFreepieBridge">https://github.com/HipsterSloth/PSMoveFreepieBridge</a> <br>FreePIE <a href="https://andersmalmgren.github.io/FreePIE/">https://andersmalmgren.github.io/FreePIE/</a> <br>FreePIE Script <a href="https://github.com/kacboy/kacboy.github.io/blob/main/files/PS%20Move%201%20Player%20Mouse.py">https://github.com/kacboy/kacboy.github.io/blob/main/files/PS%20Move%201%20Player%20Mouse.py</a> </p>
 </div>
             ]]>
         </content>
